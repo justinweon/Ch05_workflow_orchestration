@@ -30,3 +30,8 @@ build-backend = "uv_build"
 [tool.uv]
 # '이 패키지 자체는 설치 가능한 패키지가 아니다' 라고 uv 에게 알려주는 옵션 
 package = false
+
+[tool.uv.workspace]
+members = [
+    "smart-planner",
+]
